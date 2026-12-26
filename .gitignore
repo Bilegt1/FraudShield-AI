@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Datasets (keep huge CSV/Parquet files off GitHub)
+machine_learning/data/raw/*
+machine_learning/data/processed/*
+!machine_learning/data/raw/.gitkeep
+!machine_learning/data/processed/.gitkeep
+
+# Trained model weights
+*.pt
+*.pth
+*.pkl
+*.joblib
+
+# C++ build artifacts
+cpp_engine/build/
+
+# Frontend
+node_modules/
+dist/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
